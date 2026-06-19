@@ -51,7 +51,7 @@ jobs:
           echo "::error::This workflow refuses to seed the production dataset."
           exit 1
 
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: pnpm/action-setup@v6
         with:
